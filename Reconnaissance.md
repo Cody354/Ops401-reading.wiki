@@ -1,4 +1,7 @@
 [What is penetration testing](https://www.imperva.com/learn/application-security/penetration-testing/)
 
-How are the stages of a pen test very similar to those of the Cyber Kill Chain?
-Your manager has asked you to explain the benefits of a pentest to the company’s leadership. How would you lead this conversation?
+1. How are the stages of a pen test very similar to those of the Cyber Kill Chain?
+Penetration testing and the Cyber Kill Chain share similar stages in identifying and exploiting vulnerabilities. Both begin with reconnaissance to gather information about the target. They then move to vulnerability identification and exploitation preparation. In penetration testing, gaining and maintaining access is analogous to the delivery, exploitation, and installation phases in the Cyber Kill Chain. Finally, the analysis in penetration testing aligns with the command and control and actions on objectives phases in the Cyber Kill Chain.
+
+2. Your manager has asked you to explain the benefits of a pentest to the company’s leadership. How would you lead this conversation?
+Penetration testing identifies and mitigates vulnerabilities before they can be exploited by malicious actors, reducing the risk of breaches and financial losses. It offers a realistic assessment of the company’s defenses, ensuring that security measures are robust against actual threats. Compliance with industry regulations and standards is achieved through pen testing, avoiding potential fines and legal issues. This process promotes a culture of security awareness and continuous improvement within the organization. Ultimately, investing in penetration testing demonstrates a commitment to protecting the company’s assets, reputation, and customer trust.
